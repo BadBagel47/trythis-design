@@ -3,7 +3,7 @@
 Rules version: 1.16
 Inventory: 2026-12-12
 Project language: English (product text and README)
-Publishing method: not decided yet – the shared address under trythis.one (versioned path, e.g. /v1/) is owned by BadBagel47/trythis-infra (see D-002).
+Publishing method: GitHub Pages from this repo for now (decision 2026-12-12). The later shared address under trythis.one (versioned path, e.g. /v1/; own subdomain or not is undecided) is owned by BadBagel47/trythis-infra (see D-002).
 
 ## Purpose
 
@@ -33,11 +33,14 @@ Collected by trythis-infra on the user's request (2026-12-12). The user made the
   - Lighter preset from the user's example page "Glaseffekt – exempel" (a private Claude page): white glass at 18 % coverage, 16 px blur, `saturate(160%)`, light border, 20 px corners, orange accent `#ff9f1c`, Bricolage Grotesque (JetBrains Mono for numbers and labels). Source: BadBagel47/cleanup `HANDOFF.md`, "Design reference: the glass theme".
 - **Playground page (2026-12-12):** a published page the user reaches from the phone, showing every component with the controls, for the base design and the themes; a result can be saved as a preset or copied into a project. It may show a simple background image behind the glass so the effect is visible; the image must have a known licence (the example page's background images do not).
 - **Versions (2026-12-12, web rules):** the version is in the path (for example `/v1/`) and a published version never changes, so projects can cache it for a long time and update at their own pace.
+- **Saved presets live in this repo (2026-12-12, D-003):** versioned and available on every device; the playground saves a preset by getting it added here.
+- **GitHub Pages for now (2026-12-12):** the base design and the playground are published on GitHub Pages from this repo until trythis-infra sets up the shared address. Whether that address is its own subdomain under trythis.one is not decided.
 - **Ownership (2026-12-12):** a design session of its own owns this repo (base design, themes, playground). The publishing address belongs to trythis-infra (agent rules AR-040).
 
 ## One-time actions
 
 - Done 2026-12-12 (by the user): secret scanning and push protection. Dependabot security updates were already on.
+- Pending (user does it): turn on GitHub Pages – Settings → Pages → Deploy from a branch, `main`, `/ (root)`. Needed before the playground (F-002) can be seen.
 - Later: CodeQL default setup, once the repo contains code it can analyse.
 
 ## Environment notes
