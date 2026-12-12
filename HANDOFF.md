@@ -15,7 +15,7 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 - 2026-12-12: The user's existing start = the decisions passed on by trythis-infra (see Decisions); no design files yet. Confirmed with the user in the run proposal.
 - 2026-12-12: trythis-infra added the user's decisions so far (see Decisions) and backlog items F-001, F-002 and D-003, on the user's request; a design session takes over from here.
 
-- 2026-12-12: agent-rules reports two draft rules (next rules version), followed here already: AR-046 – this design session owns the base design, themes and playground; other projects propose changes here. AR-047 – no filler text: no small headings above headings, no filler in corners or margins, a setting gets a description only when its name is not enough (one short line), invented content only as clearly marked placeholders; emoji only where they suit the design.
+- 2026-12-12: agent-rules reports draft rules (next rules version), followed here already: AR-046 – this design session owns the base design, themes and playground; other projects propose changes here. AR-047 (corrected 2026-12-12) – filler is what could stand on any site; what belongs to the project (own tone, humour, illustrations, fitting emoji, motion) is personality and welcome. Style points are defaults that may be broken for a reason; only "nothing invented" is fixed (invented content only as clearly marked placeholders). AR-048 – every project has its own character; the base design is a calm foundation to build on, not a ceiling. The user's comparison: https://claude.ai/artifact/FFLRckS8q3cupisXPRfMjF
 
 ## Next steps
 
