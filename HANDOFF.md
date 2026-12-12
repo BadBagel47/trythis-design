@@ -15,6 +15,8 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 - 2026-12-12: The user's existing start = the decisions passed on by trythis-infra (see Decisions); no design files yet. Confirmed with the user in the run proposal.
 - 2026-12-12: trythis-infra added the user's decisions so far (see Decisions) and backlog items F-001, F-002 and D-003, on the user's request; a design session takes over from here.
 
+- 2026-12-12: agent-rules reports two draft rules (next rules version), followed here already: AR-046 – this design session owns the base design, themes and playground; other projects propose changes here. AR-047 – no filler text: no small headings above headings, no filler in corners or margins, a setting gets a description only when its name is not enough (one short line), invented content only as clearly marked placeholders; emoji only where they suit the design.
+
 ## Next steps
 
 1. D-001: three sketches made 2026-12-12 as a private Claude page, "Basdesign – skisser" (https://claude.ai/artifact/2SjpE4rUzaZDt5mX1hA7uz, only the user can open it): **Klar** (from Mini Sites: Inter, indigo #3B5BDB, hairlines, radius 10), **Mjuk** (Figtree, warm grey ground, teal #0F766E, soft shadows, pill buttons), **Skarp** (Space Grotesk + Inter + JetBrains Mono, black/white, orange #C2410C, radius 6). Each in light and dark. Waiting for the user's choice; then B–D of the approved run (F-004, F-001, F-002) continue – the user said "Kör alla" on 2026-12-12.
