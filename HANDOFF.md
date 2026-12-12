@@ -38,12 +38,12 @@ Collected by trythis-infra on the user's request (2026-12-12). The user made the
 
 ## One-time actions
 
-- Pending: turn on secret scanning and push protection (https://github.com/BadBagel47/trythis-design/settings/security_analysis). Dependabot security updates are already on.
+- Pending (user does it; the agent is blocked from settings): turn on secret scanning and push protection (https://github.com/BadBagel47/trythis-design/settings/security_analysis). Dependabot security updates are already on.
 - Later: CodeQL default setup, once the repo contains code it can analyse.
 
 ## Environment notes
 
-- 2026-12-12 (cloud session): agent has admin rights on this repo and can push to `main`. No access to BadBagel47/trythis-infra from this session.
+- 2026-12-12 (cloud session): agent can push to `main`, but repository settings cannot be changed from this environment (the GitHub proxy blocks settings writes) – security settings must be turned on by the user. No access to BadBagel47/trythis-infra from this session.
 
 ## Pending adaptation
 
