@@ -17,7 +17,7 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 
 ## Next steps
 
-1. Run proposal shown (BACKLOG.md, Proposed runs). Start with D-001: two or three sketches of the base design's look for the user to choose from.
+1. D-001: three sketches made 2026-12-12 as a private Claude page, "Basdesign – skisser" (https://claude.ai/artifact/2SjpE4rUzaZDt5mX1hA7uz, only the user can open it): **Klar** (from Mini Sites: Inter, indigo #3B5BDB, hairlines, radius 10), **Mjuk** (Figtree, warm grey ground, teal #0F766E, soft shadows, pill buttons), **Skarp** (Space Grotesk + Inter + JetBrains Mono, black/white, orange #C2410C, radius 6). Each in light and dark. Waiting for the user's choice; then B–D of the approved run (F-004, F-001, F-002) continue – the user said "Kör alla" on 2026-12-12.
 3. Get the publishing address and hosting from trythis-infra (D-002): trythis-infra sets it up when the first version is ready; it must be reachable from everywhere, since sites load it for every visitor.
 4. Build the base design v1 (F-004), then the glass theme as a recipe with presets (F-001) and the playground page (F-002); decide where saved presets live (D-003).
 
