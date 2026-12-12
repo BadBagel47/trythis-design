@@ -12,15 +12,14 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 ## Current state
 
 - 2026-12-12: Repo was empty (no commits, branches, issues or pull requests). `main` created with AGENTS.md, HANDOFF.md and BACKLOG.md.
-- The user has an existing start for the design and will add it to the repo. Wait for it before starting design work (D-001).
+- 2026-12-12: The user's existing start = the decisions passed on by trythis-infra (see Decisions); no design files yet. Confirmed with the user in the run proposal.
 - 2026-12-12: trythis-infra added the user's decisions so far (see Decisions) and backlog items F-001, F-002 and D-003, on the user's request; a design session takes over from here.
 
 ## Next steps
 
-1. User adds the existing start to the repo.
-2. Read the start and settle the design direction with the user (D-001).
+1. Run proposal shown (BACKLOG.md, Proposed runs). Start with D-001: two or three sketches of the base design's look for the user to choose from.
 3. Get the publishing address and hosting from trythis-infra (D-002): trythis-infra sets it up when the first version is ready; it must be reachable from everywhere, since sites load it for every visitor.
-4. Build the glass theme as a recipe with presets (F-001) and the playground page (F-002); decide where saved presets live (D-003).
+4. Build the base design v1 (F-004), then the glass theme as a recipe with presets (F-001) and the playground page (F-002); decide where saved presets live (D-003).
 
 ## Decisions
 
@@ -38,7 +37,7 @@ Collected by trythis-infra on the user's request (2026-12-12). The user made the
 
 ## One-time actions
 
-- Pending (user does it; the agent is blocked from settings): turn on secret scanning and push protection (https://github.com/BadBagel47/trythis-design/settings/security_analysis). Dependabot security updates are already on.
+- Done 2026-12-12 (by the user): secret scanning and push protection. Dependabot security updates were already on.
 - Later: CodeQL default setup, once the repo contains code it can analyse.
 
 ## Environment notes
