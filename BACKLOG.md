@@ -11,6 +11,7 @@ IDs: B- (bug), F- (feature), D- (planning/design). Priority: High, Medium, Low.
 | F-001 | Feature | High | Decided by the user 2026-12-12 | Glass theme as a recipe with controls (glass colour and coverage, blur, outline, corners, accent, typeface) and presets: Obsidian (default) and the lighter example-page preset; the user can save more. Values and sources in HANDOFF.md, Decisions. No moving background. |
 | F-002 | Feature | High | Decided by the user 2026-12-12 | Playground page, published and usable on a phone: every component with the controls, for the base design and the themes; save a result as a preset or copy it into a project. Optional background image with a known licence. |
 | F-004 | Feature | High | Open | Base design v1 in plain CSS: colour, type and spacing tokens and the components, built to Chrome's Modern Web Guidance and WEB.md, in the look chosen in D-001. Themes (F-001) are variants of it. Include an automated contrast check of every text, field-border and control colour pair in both themes (the sketches had unreadable button text and too faint field borders until checked, 2026-12-12). |
+| F-005 | Feature | Medium | Open | Map controls component (proposed by geo-kit 2026-12-13 on the user's request; geo-kit F-035, F-036): a vertical group with zoom in (+) and zoom out (−), later optionally "show my position"; bottom right by default; tap targets at least 48 px, clear pressed state, keyboard focus ring, aria labels, readable over light and dark maps (own button background), SVG icons centred per WEB.md point 4. Interface agreed with geo-kit (provisional until v1): class `.tt-map-controls` on the group, `.tt-map-btn` on each button; CSS variables `--tt-map-btn-size`, `--tt-map-btn-bg`, `--tt-map-btn-fg`, `--tt-map-btn-border`, `--tt-map-btn-radius`, `--tt-map-btn-shadow`, `--tt-map-btn-gap`, `--tt-map-offset`. The base design sets them from its own tokens; projects may override them. |
 
 ## Proposed runs
 
@@ -25,6 +26,8 @@ Snapshot 2026-12-12. Prioritised for: choosing the look first, since everything 
 - **D** – strong model, high level – Playground page – builds on B and C
   - F-002 – A page usable on a phone with every component and the controls; save as a preset or copy into a project.
   - Published on GitHub Pages from this repo until the shared address exists (decided); the user turns Pages on once.
+- **E** – strong model, high level – Map controls – builds on B; not yet approved (added after "Kör alla")
+  - F-005 – Zoom buttons for maps in the base design, with variables geo-kit can read; geo-kit switches to them when v1 is published.
 
 ## Done
 
