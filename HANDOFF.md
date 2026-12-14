@@ -1,6 +1,6 @@
 # HANDOFF
 
-Rules version: 1.16
+Rules version: 1.17
 Inventory: 2026-12-12
 Project language: English (product text and README)
 Publishing method: GitHub Pages from this repo for now (decision 2026-12-12). The later shared address under trythis.one (versioned path, e.g. /v1/; own subdomain or not is undecided) is owned by BadBagel47/trythis-infra (see D-002).
@@ -15,7 +15,7 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 - 2026-12-12: The user's existing start = the decisions passed on by trythis-infra (see Decisions); no design files yet. Confirmed with the user in the run proposal.
 - 2026-12-12: trythis-infra added the user's decisions so far (see Decisions) and backlog items F-001, F-002 and D-003, on the user's request; a design session takes over from here.
 
-- 2026-12-12: agent-rules reports draft rules (next rules version), followed here already: AR-046 – this design session owns the base design, themes and playground; other projects propose changes here. AR-047 (corrected 2026-12-12) – filler is what could stand on any site; what belongs to the project (own tone, humour, illustrations, fitting emoji, motion) is personality and welcome. Style points are defaults that may be broken for a reason; only "nothing invented" is fixed (invented content only as clearly marked placeholders). AR-048 – every project has its own character; the base design is a calm foundation to build on, not a ceiling. The user's comparison: https://claude.ai/artifact/FFLRckS8q3cupisXPRfMjF
+- 2026-12-14: Adapted to rules v1.17. Most relevant here: AR-046 – this design session owns the base design, its themes and the playground; projects propose changes here. AR-047 – no filler (what could stand on any site), but the project's own tone, wit, illustrations, fitting emoji and motion are welcome; style points are defaults that may be broken for a reason; nothing invented (needed reviews or quotes are marked placeholders listed in the backlog). AR-048 – the base design is a foundation to build character on, not a ceiling. Nothing else needed changing: no auto-merge workflow (the agent pushes to main) and no agent pointer files. The user's comparison: https://claude.ai/artifact/FFLRckS8q3cupisXPRfMjF
 
 ## Next steps
 
