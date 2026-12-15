@@ -23,6 +23,10 @@ The shared base design and themes for the user's web projects (WEB.md point 9). 
 3. Get the publishing address and hosting from trythis-infra (D-002): trythis-infra sets it up when the first version is ready; it must be reachable from everywhere, since sites load it for every visitor.
 4. Build the base design v1 (F-004), then the glass theme as a recipe with presets (F-001) and the playground page (F-002); decide where saved presets live (D-003).
 
+## Documentation map
+
+- [docs/input/](docs/input/) – input from other projects, e.g. cleanup's glass refinements for F-001.
+
 ## Decisions
 
 Collected by trythis-infra on the user's request (2026-12-12). The user made these in the agent-rules session (AR-045) and they were passed on to trythis-infra F-031:
